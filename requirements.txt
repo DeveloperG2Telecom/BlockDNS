@@ -1,0 +1,9 @@
+# BlockDNS - Teste de Bloqueio de Domínio
+# Dependências do projeto
+
+# Para criar executável
+pyinstaller>=5.13.0
+
+# Para suporte a imagens (logo)
+Pillow>=10.0.0
+
